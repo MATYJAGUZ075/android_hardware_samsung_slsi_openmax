@@ -18,7 +18,8 @@ LOCAL_CFLAGS := \
     -Wno-unused-parameter \
     -Wno-unused-variable \
     -Wno-parentheses-equality \
-    -Wno-undefined-inline
+    -Wno-undefined-inline \
+    -Wno-switch
 LOCAL_CFLAGS += -DUSE_SKYPE_HD
 LOCAL_CFLAGS += -DBUILD_ENC
 
