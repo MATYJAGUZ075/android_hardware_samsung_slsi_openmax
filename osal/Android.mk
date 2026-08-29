@@ -191,7 +191,11 @@ LOCAL_ADDITIONAL_DEPENDENCIES := \
 ifeq ($(BOARD_USE_ANDROID), true)
 LOCAL_C_INCLUDES += \
 	$(ANDROID_MEDIA_INC)/hardware \
-	$(TOP)/system/core/libion/include
+	$(TOP)/system/core/libion/include \
+	$(TOP)/frameworks/native/libs/nativebase/include \
+	$(TOP)/frameworks/native/libs/nativewindow/include \
+	$(TOP)/frameworks/native/libs/ui/include \
+	$(TOP)/system/core/libutils/include
 endif
 
 ifeq ($(BOARD_USE_KHRONOS_OMX_HEADER), true)

@@ -29,7 +29,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-#include <system/window.h>
+#include <nativebase/nativebase.h>
 #include <cutils/properties.h>
 #include <ui/GraphicBuffer.h>
 #include <ui/GraphicBufferMapper.h>
