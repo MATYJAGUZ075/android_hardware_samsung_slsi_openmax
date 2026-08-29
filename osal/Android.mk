@@ -169,7 +169,7 @@ ifeq ($(TARGET_BOARD_PLATFORM),exynos4)
 LOCAL_CFLAGS += -DUSE_MFC5X_ALIGNMENT
 endif
 
-LOCAL_SHARED_LIBRARIES := libhardware
+LOCAL_SHARED_LIBRARIES := libhardware libion
 LOCAL_STATIC_LIBRARIES := liblog libcutils libExynosVideoApi
 
 LOCAL_C_INCLUDES := \
@@ -191,7 +191,8 @@ LOCAL_ADDITIONAL_DEPENDENCIES := \
 ifeq ($(BOARD_USE_ANDROID), true)
 LOCAL_C_INCLUDES += \
 	$(ANDROID_MEDIA_INC)/hardware \
-	$(TOP)/system/core/libion/include \
+	$(TOP)/system/memory/libion/include \
+	$(TOP)/system/memory/libion/kernel-headers \
 	$(TOP)/frameworks/native/libs/nativebase/include \
 	$(TOP)/frameworks/native/libs/nativewindow/include \
 	$(TOP)/frameworks/native/libs/ui/include \
