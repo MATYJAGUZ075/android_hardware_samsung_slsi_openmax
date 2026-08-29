@@ -31,9 +31,6 @@
 
 #include <nativebase/nativebase.h>
 #include <cutils/properties.h>
-#include <ui/GraphicBuffer.h>
-#include <ui/GraphicBufferMapper.h>
-#include <ui/Rect.h>
 #include <media/hardware/OMXPluginBase.h>
 #include <media/hardware/HardwareAPI.h>
 #include <hardware/hardware.h>
